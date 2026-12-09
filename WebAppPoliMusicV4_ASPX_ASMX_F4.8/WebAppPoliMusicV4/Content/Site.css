@@ -1,0 +1,108 @@
+﻿/* ============================================================
+   PoliMusic V4 · Tema global (modo oscuro)
+   ============================================================ */
+
+:root {
+    --poly-bg: #0b0b0f;
+    --poly-panel: #16161c;
+    --poly-panel-soft: #1d1d25;
+    --poly-border: #2a2a33;
+    --poly-text: #f5f5f7;
+    --poly-muted: #9b9ba3;
+    --poly-accent: #fa233b;
+}
+
+html,
+body {
+    min-height: 100%;
+    background: radial-gradient(1200px 600px at 15% -10%, #24101a 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #101b2b 0%, transparent 50%),
+        var(--poly-bg);
+    background-attachment: fixed;
+    color: var(--poly-text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    padding-bottom: 24px;
+}
+
+a {
+    color: var(--poly-accent);
+}
+
+a:hover {
+    color: #ff4d61;
+}
+
+/* Barra de navegación */
+.poly-navbar {
+    background: rgba(11, 11, 15, 0.86);
+    border-bottom: 1px solid var(--poly-border);
+    backdrop-filter: blur(14px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.poly-navbar .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #fff;
+}
+
+.poly-navbar .nav-link {
+    color: var(--poly-muted);
+    font-weight: 500;
+    transition: color 0.15s ease;
+}
+
+.poly-navbar .nav-link:hover,
+.poly-navbar .nav-link:focus {
+    color: #fff;
+}
+
+.poly-navbar .navbar-toggler {
+    border-color: var(--poly-border);
+}
+
+/* Contenedor principal */
+.body-content {
+    padding-top: 28px;
+    max-width: 1120px;
+}
+
+/* Pie de página */
+.poly-footer {
+    margin-top: 40px;
+    color: var(--poly-muted);
+    font-size: 13px;
+}
+
+.poly-footer hr {
+    border-color: var(--poly-border);
+    opacity: 1;
+}
+
+/* Páginas informativas */
+.poly-simple h1 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.poly-simple p {
+    color: var(--poly-muted);
+}
+
+/* Alertas */
+.alert-danger {
+    background: rgba(250, 35, 59, 0.12);
+    border: 1px solid rgba(250, 35, 59, 0.4);
+    color: #ffb3bc;
+    border-radius: 12px;
+}
+
+.alert-danger code {
+    color: #fff;
+}

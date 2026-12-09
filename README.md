@@ -5,6 +5,9 @@ Aplicación web monolítica de una sola capa construida con **ASP.NET WebForms**
 
 **Repositorio GitHub:** <https://github.com/Kevin12pf/AppWebAvKevinLlugcha>
 
+> **Nueva versión — Laboratorio WebService SOAP + XML:** el proyecto V4 (servicio ASMX + aplicación consumidora)
+> está en [`WebAppPoliMusicV4_ASPX_ASMX_F4.8/`](WebAppPoliMusicV4_ASPX_ASMX_F4.8/README.md).
+
 ---
 
 ## 1. Funcionalidades
