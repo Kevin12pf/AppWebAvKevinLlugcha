@@ -1,4 +1,4 @@
-<%@ Page Title="Song" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Song.aspx.cs" Inherits="WebAppPoliMusicV4.Song" %>
+<%@ Page Title="Song" Async="true" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Song.aspx.cs" Inherits="WebAppPoliMusicV4.Song" %>
 
 <asp:Content ID="HeadContent" ContentPlaceHolderID="HeadContent" runat="server">
     <link href="<%= ResolveUrl("~/Content/Song.css") %>" rel="stylesheet" />
@@ -6,9 +6,9 @@
 
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
     <header class="song-hero">
-        <span class="song-badge">WebService SOAP + XML</span>
+        <span class="song-badge">REST + SOAP + XML</span>
         <h1>Canciones</h1>
-        <p class="song-subtitle">Datos obtenidos de la llamada al servicio Web SOAP <code>WebServiceSong.asmx</code>.</p>
+        <p class="song-subtitle">Datos obtenidos desde la Web API REST <code>WebApiPoliMusicRestXMLV4</code> y desde el WebService SOAP <code>WebServiceSong.asmx</code>.</p>
         <p class="song-user">PoliMusic · <strong>KevinLlugcha</strong></p>
     </header>
 
@@ -16,7 +16,21 @@
 
     <section class="song-panel">
         <div class="panel-heading">
-            <h2>1. GridView simple</h2>
+            <h2>1. GridView REST + XML</h2>
+            <span class="panel-hint">Método GET · WebApiPoliMusicRestXMLV4</span>
+        </div>
+        <div class="table-wrap">
+            <asp:GridView ID="gridViewSongRestXml" runat="server"
+                CssClass="table poly-table"
+                GridLines="None"
+                EmptyDataText="No hay canciones en la biblioteca.">
+            </asp:GridView>
+        </div>
+    </section>
+
+    <section class="song-panel">
+        <div class="panel-heading">
+            <h2>2. GridView simple SOAP</h2>
             <span class="panel-hint">AutoGenerateColumns = True · método Read()</span>
         </div>
         <div class="table-wrap">
@@ -30,7 +44,7 @@
 
     <section class="song-panel">
         <div class="panel-heading">
-            <h2>2. GridView con reproductor</h2>
+            <h2>3. GridView con reproductor SOAP</h2>
             <span class="panel-hint">Método ReadDataSet() · audio HTML5</span>
         </div>
         <div class="table-wrap">
