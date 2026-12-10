@@ -1,41 +1,28 @@
 ﻿<main>
     <section class="row" aria-labelledby="polyTitle">
-        <h1 id="polyTitle">PoliMusic · Kevin Llugcha</h1>
+        <h1 id="polyTitle">PoliMusic KevinLlugcha</h1>
         <p class="lead">
-            Web API REST + XML construida con ASP.NET Web API sobre .NET Framework 4.8.
-            Expone las operaciones CRUD de la tabla <code>TBL_SONG</code> de la base de datos
+            Web API REST + XML para la gestión de las canciones de la base de datos
             <code>BDD_PoliMusic</code>.
         </p>
         <p>
             <a class="btn btn-primary btn-md" href="@Url.Action("Index", "Help", new { area = "" })">
-                Ver documentación API &raquo;
+                API &raquo;
             </a>
         </p>
     </section>
     <div class="row">
-        <section class="col-md-4" aria-labelledby="endpointsTitle">
-            <h2 id="endpointsTitle">Endpoints</h2>
-            <ul>
-                <li><code>GET /api/song</code></li>
-                <li><code>GET /api/song/{id}</code></li>
-                <li><code>POST /api/song</code></li>
-                <li><code>PUT /api/song/{id}</code></li>
-                <li><code>DELETE /api/song/{id}</code></li>
-            </ul>
+        <section class="col-md-4" aria-labelledby="recursosTitle">
+            <h2 id="recursosTitle">Recursos</h2>
+            <p>Operaciones GET, POST, PUT y DELETE sobre <code>/api/song</code>.</p>
         </section>
-        <section class="col-md-4" aria-labelledby="formatsTitle">
-            <h2 id="formatsTitle">Formatos</h2>
-            <p>
-                La API negocia el contenido automáticamente. Devuelve <strong>XML</strong> cuando se
-                solicita con <code>Accept: application/xml</code> y <strong>JSON</strong> por defecto.
-            </p>
+        <section class="col-md-4" aria-labelledby="formatosTitle">
+            <h2 id="formatosTitle">Formatos</h2>
+            <p>JSON por defecto y XML con <code>Accept: application/xml</code>.</p>
         </section>
-        <section class="col-md-4" aria-labelledby="docsTitle">
-            <h2 id="docsTitle">Documentación</h2>
-            <p>
-                La opción <strong>API</strong> del menú abre la documentación generada
-                automáticamente con los recursos, parámetros y ejemplos de cada endpoint.
-            </p>
+        <section class="col-md-4" aria-labelledby="documentacionTitle">
+            <h2 id="documentacionTitle">Documentación</h2>
+            <p>La opción API del menú muestra la documentación generada automáticamente.</p>
         </section>
     </div>
 </main>

@@ -35,7 +35,7 @@ namespace WebAppPoliMusicV4
         }
 
         /// <summary>
-        /// Consume la Web API REST + XML (WebApiPoliMusicRestXMLV4) y llena el tercer GridView.
+        /// Consume la Web API REST + XML (WebApiPoliMusicRestXMLV4) y llena el GridView gridViewSongRestXml.
         /// </summary>
         private async Task LoadSongsRestXml()
         {

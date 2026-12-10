@@ -7,13 +7,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title><%: Page.Title %> · PoliMusic KevinLlugcha</title>
     <link href="<%= ResolveUrl("~/Content/bootstrap.min.css") %>" rel="stylesheet" />
-    <link href="<%= ResolveUrl("~/Content/Site.css") %>" rel="stylesheet" />
+    <link href="<%= ResolveUrl("~/Content/Site.css") %>?v=2" rel="stylesheet" />
     <asp:ContentPlaceHolder ID="HeadContent" runat="server">
     </asp:ContentPlaceHolder>
 </head>
 <body>
     <form runat="server">
-        <nav class="navbar navbar-expand-sm navbar-dark poly-navbar">
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
             <div class="container">
                 <a class="navbar-brand" href="<%= ResolveUrl("~/Default.aspx") %>">PoliMusic · KevinLlugcha</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#polyNavbar"
@@ -42,9 +42,9 @@
         <div class="container body-content">
             <asp:ContentPlaceHolder ID="MainContent" runat="server">
             </asp:ContentPlaceHolder>
-            <footer class="poly-footer">
+            <footer>
                 <hr />
-                <p>&copy; <%: DateTime.Now.Year %> · PoliMusic KevinLlugcha — Laboratorio WebService SOAP + XML</p>
+                <p>&copy; <%: DateTime.Now.Year %> - PoliMusic KevinLlugcha</p>
             </footer>
         </div>
     </form>
